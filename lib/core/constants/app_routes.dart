@@ -1,0 +1,34 @@
+class AppRoutes {
+  static const String splash = '/splash';
+  static const String onboarding = '/onboarding';
+  static const String login = '/login';
+  static const String register = '/register';
+  static const String home = '/home';
+  static const String search = '/search';
+  static const String productListing = '/product-listing';
+  static const String productDetails = '/product-details';
+  static const String cart = '/cart';
+  static const String checkout = '/checkout';
+  static const String orderConfirmed = '/order-confirmed';
+  static const String orderHistory = '/order-history';
+  static const String trackOrder = '/track-order';
+  static const String wishlist = '/wishlist';
+  static const String profile = '/profile';
+  static const String notifications = '/notifications';
+  static const String settings = '/settings';
+  static const String feedback = '/feedback';
+  static const String helpSupport = '/help-support';
+  static const String categoryWomen = '/category-women';
+  static const String categoryMen = '/category-men';
+  static const String categoryKids = '/category-kids';
+  static const String categoryFootwear = '/category-footwear';
+  static const String categoryBags = '/category-bags';
+  static const String categoryJewellery = '/category-jewellery';
+  static const String categoryBeauty = '/category-beauty';
+  static const String categorySports = '/category-sports';
+  static const String personalDetails = '/personal-details';
+  static const String addresses = '/addresses';
+  static const String addAddress = '/add-address';
+  static const String paymentDetails = '/payment-details';
+  static const String orderDetails = '/order-details';
+}

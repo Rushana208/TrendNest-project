@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "735106498958",
+    "project_id": "trendnest-2d86d",
+    "storage_bucket": "trendnest-2d86d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:735106498958:android:33abf5fdcf212358c024df",
+        "android_client_info": {
+          "package_name": "com.example.trendnest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD62tjvZTTr4lfLJpQAhDTHcSwQRH7JIqo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
